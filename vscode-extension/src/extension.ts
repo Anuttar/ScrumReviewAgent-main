@@ -27,9 +27,10 @@ export function activate(context: vscode.ExtensionContext) {
         return [
           new vscode.McpStdioServerDefinition(
             'azuredevops',
-            'node',
+            process.execPath,
             [serverEntry],
             {
+              ELECTRON_RUN_AS_NODE: '1',
               AZURE_DEVOPS_ORG_URL: orgUrl,
               AZURE_DEVOPS_PROJECT: project,
               AZURE_DEVOPS_TEAM: team,

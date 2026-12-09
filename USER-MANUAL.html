@@ -1,0 +1,1087 @@
+<!DOCTYPE html><html><head>
+      <title>USER-MANUAL</title>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      
+      <link rel="stylesheet" href="file:///c:\Users\Z0045TAK\.vscode\extensions\shd101wyy.markdown-preview-enhanced-0.8.30\crossnote\dependencies\katex\katex.min.css">
+      
+      
+      
+      
+      
+      
+      
+      <style>
+      code[class*=language-],pre[class*=language-]{color:#333;background:0 0;font-family:Consolas,"Liberation Mono",Menlo,Courier,monospace;text-align:left;white-space:pre;word-spacing:normal;word-break:normal;word-wrap:normal;line-height:1.4;-moz-tab-size:8;-o-tab-size:8;tab-size:8;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}pre[class*=language-]{padding:.8em;overflow:auto;border-radius:3px;background:#f5f5f5}:not(pre)>code[class*=language-]{padding:.1em;border-radius:.3em;white-space:normal;background:#f5f5f5}.token.blockquote,.token.comment{color:#969896}.token.cdata{color:#183691}.token.doctype,.token.macro.property,.token.punctuation,.token.variable{color:#333}.token.builtin,.token.important,.token.keyword,.token.operator,.token.rule{color:#a71d5d}.token.attr-value,.token.regex,.token.string,.token.url{color:#183691}.token.atrule,.token.boolean,.token.code,.token.command,.token.constant,.token.entity,.token.number,.token.property,.token.symbol{color:#0086b3}.token.prolog,.token.selector,.token.tag{color:#63a35c}.token.attr-name,.token.class,.token.class-name,.token.function,.token.id,.token.namespace,.token.pseudo-class,.token.pseudo-element,.token.url-reference .token.variable{color:#795da3}.token.entity{cursor:help}.token.title,.token.title .token.punctuation{font-weight:700;color:#1d3e81}.token.list{color:#ed6a43}.token.inserted{background-color:#eaffea;color:#55a532}.token.deleted{background-color:#ffecec;color:#bd2c00}.token.bold{font-weight:700}.token.italic{font-style:italic}.language-json .token.property{color:#183691}.language-markup .token.tag .token.punctuation{color:#333}.language-css .token.function,code.language-css{color:#0086b3}.language-yaml .token.atrule{color:#63a35c}code.language-yaml{color:#183691}.language-ruby .token.function{color:#333}.language-markdown .token.url{color:#795da3}.language-makefile .token.symbol{color:#795da3}.language-makefile .token.variable{color:#183691}.language-makefile .token.builtin{color:#0086b3}.language-bash .token.keyword{color:#0086b3}pre[data-line]{position:relative;padding:1em 0 1em 3em}pre[data-line] .line-highlight-wrapper{position:absolute;top:0;left:0;background-color:transparent;display:block;width:100%}pre[data-line] .line-highlight{position:absolute;left:0;right:0;padding:inherit 0;margin-top:1em;background:hsla(24,20%,50%,.08);background:linear-gradient(to right,hsla(24,20%,50%,.1) 70%,hsla(24,20%,50%,0));pointer-events:none;line-height:inherit;white-space:pre}pre[data-line] .line-highlight:before,pre[data-line] .line-highlight[data-end]:after{content:attr(data-start);position:absolute;top:.4em;left:.6em;min-width:1em;padding:0 .5em;background-color:hsla(24,20%,50%,.4);color:#f4f1ef;font:bold 65%/1.5 sans-serif;text-align:center;vertical-align:.3em;border-radius:999px;text-shadow:none;box-shadow:0 1px #fff}pre[data-line] .line-highlight[data-end]:after{content:attr(data-end);top:auto;bottom:.4em}html body{font-family:'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif;font-size:16px;line-height:1.6;color:#333;background-color:#fff;overflow:initial;box-sizing:border-box;word-wrap:break-word}html body>:first-child{margin-top:0}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{line-height:1.2;margin-top:1em;margin-bottom:16px;color:#000}html body h1{font-size:2.25em;font-weight:300;padding-bottom:.3em}html body h2{font-size:1.75em;font-weight:400;padding-bottom:.3em}html body h3{font-size:1.5em;font-weight:500}html body h4{font-size:1.25em;font-weight:600}html body h5{font-size:1.1em;font-weight:600}html body h6{font-size:1em;font-weight:600}html body h1,html body h2,html body h3,html body h4,html body h5{font-weight:600}html body h5{font-size:1em}html body h6{color:#5c5c5c}html body strong{color:#000}html body del{color:#5c5c5c}html body a:not([href]){color:inherit;text-decoration:none}html body a{color:#08c;text-decoration:none}html body a:hover{color:#00a3f5;text-decoration:none}html body img{max-width:100%}html body>p{margin-top:0;margin-bottom:16px;word-wrap:break-word}html body>ol,html body>ul{margin-bottom:16px}html body ol,html body ul{padding-left:2em}html body ol.no-list,html body ul.no-list{padding:0;list-style-type:none}html body ol ol,html body ol ul,html body ul ol,html body ul ul{margin-top:0;margin-bottom:0}html body li{margin-bottom:0}html body li.task-list-item{list-style:none}html body li>p{margin-top:0;margin-bottom:0}html body .task-list-item-checkbox{margin:0 .2em .25em -1.8em;vertical-align:middle}html body .task-list-item-checkbox:hover{cursor:pointer}html body blockquote{margin:16px 0;font-size:inherit;padding:0 15px;color:#5c5c5c;background-color:#f0f0f0;border-left:4px solid #d6d6d6}html body blockquote>:first-child{margin-top:0}html body blockquote>:last-child{margin-bottom:0}html body hr{height:4px;margin:32px 0;background-color:#d6d6d6;border:0 none}html body table{margin:10px 0 15px 0;border-collapse:collapse;border-spacing:0;display:block;width:100%;overflow:auto;word-break:normal;word-break:keep-all}html body table th{font-weight:700;color:#000}html body table td,html body table th{border:1px solid #d6d6d6;padding:6px 13px}html body dl{padding:0}html body dl dt{padding:0;margin-top:16px;font-size:1em;font-style:italic;font-weight:700}html body dl dd{padding:0 16px;margin-bottom:16px}html body code{font-family:Menlo,Monaco,Consolas,'Courier New',monospace;font-size:.85em;color:#000;background-color:#f0f0f0;border-radius:3px;padding:.2em 0}html body code::after,html body code::before{letter-spacing:-.2em;content:'\00a0'}html body pre>code{padding:0;margin:0;word-break:normal;white-space:pre;background:0 0;border:0}html body .highlight{margin-bottom:16px}html body .highlight pre,html body pre{padding:1em;overflow:auto;line-height:1.45;border:#d6d6d6;border-radius:3px}html body .highlight pre{margin-bottom:0;word-break:normal}html body pre code,html body pre tt{display:inline;max-width:initial;padding:0;margin:0;overflow:initial;line-height:inherit;word-wrap:normal;background-color:transparent;border:0}html body pre code:after,html body pre code:before,html body pre tt:after,html body pre tt:before{content:normal}html body blockquote,html body dl,html body ol,html body p,html body pre,html body ul{margin-top:0;margin-bottom:16px}html body kbd{color:#000;border:1px solid #d6d6d6;border-bottom:2px solid #c7c7c7;padding:2px 4px;background-color:#f0f0f0;border-radius:3px}@media print{html body{background-color:#fff}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{color:#000;page-break-after:avoid}html body blockquote{color:#5c5c5c}html body pre{page-break-inside:avoid}html body table{display:table}html body img{display:block;max-width:100%;max-height:100%}html body code,html body pre{word-wrap:break-word;white-space:pre}}.markdown-preview{width:100%;height:100%;box-sizing:border-box}.markdown-preview ul{list-style:disc}.markdown-preview ul ul{list-style:circle}.markdown-preview ul ul ul{list-style:square}.markdown-preview ol{list-style:decimal}.markdown-preview ol ol,.markdown-preview ul ol{list-style-type:lower-roman}.markdown-preview ol ol ol,.markdown-preview ol ul ol,.markdown-preview ul ol ol,.markdown-preview ul ul ol{list-style-type:lower-alpha}.markdown-preview .newpage,.markdown-preview .pagebreak{page-break-before:always}.markdown-preview pre.line-numbers{position:relative;padding-left:3.8em;counter-reset:linenumber}.markdown-preview pre.line-numbers>code{position:relative}.markdown-preview pre.line-numbers .line-numbers-rows{position:absolute;pointer-events:none;top:1em;font-size:100%;left:0;width:3em;letter-spacing:-1px;border-right:1px solid #999;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}.markdown-preview pre.line-numbers .line-numbers-rows>span{pointer-events:none;display:block;counter-increment:linenumber}.markdown-preview pre.line-numbers .line-numbers-rows>span:before{content:counter(linenumber);color:#999;display:block;padding-right:.8em;text-align:right}.markdown-preview .mathjax-exps .MathJax_Display{text-align:center!important}.markdown-preview:not([data-for=preview]) .code-chunk .code-chunk-btn-group{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .status{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .output-div{margin-bottom:16px}.markdown-preview .md-toc{padding:0}.markdown-preview .md-toc .md-toc-details{margin:0;padding:0;border:none}.markdown-preview .md-toc summary.md-toc-link-wrapper{cursor:pointer;list-style-position:outside}.markdown-preview .md-toc summary.md-toc-link-wrapper::marker{font-size:.85em}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link div,.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}.markdown-preview .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='0']{margin-left:12px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='1']{margin-left:28px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='2']{margin-left:44px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='3']{margin-left:60px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='4']{margin-left:76px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='5']{margin-left:80px}.markdown-preview a.tag,.markdown-preview a.tag:active,.markdown-preview a.tag:link,.markdown-preview a.tag:visited,.markdown-preview span.tag:not(.token){display:inline-block;background-color:var(--vscode-badge-background,rgba(127,127,127,.18));color:var(--vscode-badge-foreground,currentColor);border-radius:2em;font-size:.85em;font-weight:500;padding:.05em .55em;line-height:1.5;white-space:nowrap;text-decoration:none;text-shadow:none;box-shadow:none;transition:background-color .12s ease,opacity .12s ease}.markdown-preview a.tag{cursor:pointer}.markdown-preview a.tag:focus,.markdown-preview a.tag:hover{background-color:var(--vscode-badge-background,rgba(127,127,127,.32));color:var(--vscode-badge-foreground,currentColor);opacity:.85;text-decoration:none;outline:0}.markdown-preview .wikilink-embed-content{border-left:3px solid var(--vscode-textBlockQuote-border,rgba(128,128,128,.3));background:var(--vscode-textBlockQuote-background,rgba(128,128,128,.05));margin:.5em 0;padding:.5em .75em;border-radius:0 3px 3px 0}.markdown-preview .wikilink-embed-content.wikilink-embed-error{border-left-color:var(--vscode-errorForeground,#cf222e);color:var(--vscode-errorForeground,#cf222e);font-style:italic;opacity:.8}.markdown-preview .wikilink-embed-content h1:first-child,.markdown-preview .wikilink-embed-content h2:first-child,.markdown-preview .wikilink-embed-content h3:first-child,.markdown-preview .wikilink-embed-content h4:first-child,.markdown-preview .wikilink-embed-content h5:first-child,.markdown-preview .wikilink-embed-content h6:first-child{margin-top:.25em}.markdown-preview .wikilink-embed-content .wikilink-embed-content{margin:.25em 0;padding:.25em .5em}.markdown-preview .block-id{display:none}.scrollbar-style::-webkit-scrollbar{width:8px}.scrollbar-style::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}.scrollbar-style::-webkit-scrollbar-thumb{border-radius:5px;background-color:var(--vscode-scrollbarSlider-background,rgba(150,150,150,.66));border:4px solid var(--vscode-scrollbarSlider-background,rgba(150,150,150,.66));background-clip:content-box}.scrollbar-style::-webkit-scrollbar-thumb:hover{background-color:var(--vscode-scrollbarSlider-hoverBackground,rgba(120,120,120,.66))}html body[for=html-export]:not([data-presentation-mode]){position:relative;width:100%;height:100%;top:0;left:0;margin:0;padding:0;overflow:auto}html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{position:relative;top:0;min-height:100vh}@media screen and (min-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em calc(50% - 457px + 2em)}}@media screen and (max-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{font-size:14px!important;padding:1em}}@media print{html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{display:none}}html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{position:fixed;bottom:8px;left:8px;font-size:28px;cursor:pointer;color:inherit;z-index:99;width:32px;text-align:center;opacity:.4}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] #sidebar-toc-btn{opacity:1}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc{position:fixed;top:0;left:0;width:300px;height:100%;padding:32px 0 48px 0;font-size:14px;box-shadow:0 0 4px rgba(150,150,150,.33);box-sizing:border-box;overflow:auto;background-color:inherit}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar{width:8px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-thumb{border-radius:5px;background-color:var(--vscode-scrollbarSlider-background,rgba(150,150,150,.66));border:4px solid var(--vscode-scrollbarSlider-background,rgba(150,150,150,.66));background-clip:content-box}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-thumb:hover{background-color:var(--vscode-scrollbarSlider-hoverBackground,rgba(120,120,120,.66))}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc a{text-decoration:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc{padding:0 16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-details{margin:0;padding:0;border:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link div,html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='0']{padding-left:0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='1']{padding-left:16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='2']{padding-left:32px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='3']{padding-left:48px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='4']{padding-left:64px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='5']{padding-left:80px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{left:300px;width:calc(100% - 300px);padding:2em calc(50% - 457px - 300px / 2);margin:0;box-sizing:border-box}@media screen and (max-width:1274px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{width:100%}}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .markdown-preview{left:50%;transform:translateX(-50%)}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .md-sidebar-toc{display:none}
+/* Please visit the URL below for more information: */
+/*   https://shd101wyy.github.io/markdown-preview-enhanced/#/customize-css */
+
+      </style>
+      <!-- The content below will be included at the end of the <head> element. -->
+<script type="text/javascript">
+  document.addEventListener("DOMContentLoaded", function () {
+    // your code here
+  });
+</script>
+    </head>
+    <body for="html-export">
+      <div class="crossnote markdown-preview  ">
+      
+<h1 id="sara--user-manual">SARA — User Manual </h1>
+<p>SARA (Scrum Assistant for Reporting and Automation) is your AI-powered Agile assistant inside VS Code. This manual covers every feature, with example prompts and expected outputs.</p>
+<blockquote>
+<p><strong>First time?</strong> See <a href="SETUP-GUIDE.md">SETUP-GUIDE.md</a> for installation and configuration.</p>
+</blockquote>
+<hr>
+<h2 id="table-of-contents">Table of Contents </h2>
+<ol>
+<li><a href="#1-getting-started">Getting Started</a></li>
+<li><a href="#2-sprint-overview--health-analysis">Sprint Overview &amp; Health Analysis</a></li>
+<li><a href="#3-developer-performance">Developer Performance</a></li>
+<li><a href="#4-burndown-charts">Burndown Charts</a></li>
+<li><a href="#5-team-capacity">Team Capacity</a></li>
+<li><a href="#6-carryover--spillover-detection">Carryover &amp; Spillover Detection</a></li>
+<li><a href="#7-delivery-analysis-epics--features">Delivery Analysis (Epics &amp; Features)</a></li>
+<li><a href="#8-retrospective-analysis">Retrospective Analysis</a></li>
+<li><a href="#9-bug-trend-analysis">Bug Trend Analysis</a></li>
+<li><a href="#10-pipeline-health">Pipeline Health</a></li>
+<li><a href="#11-work-item-management">Work Item Management</a></li>
+<li><a href="#12-work-item-decomposition">Work Item Decomposition</a></li>
+<li><a href="#13-email-drafting">Email Drafting</a></li>
+<li><a href="#14-sharepoint-integration">SharePoint Integration</a></li>
+<li><a href="#15-prompt-templates">Prompt Templates</a></li>
+<li><a href="#16-tips--best-practices">Tips &amp; Best Practices</a></li>
+</ol>
+<hr>
+<h2 id="1-getting-started">1. Getting Started </h2>
+<h3 id="how-to-open-sara">How to Open SARA </h3>
+<ol>
+<li>Open VS Code</li>
+<li>Open <strong>Copilot Chat</strong> (<code>Ctrl+Shift+I</code>)</li>
+<li>Click the agent picker dropdown at the top of the chat panel</li>
+<li>Select <strong>Sprint Review Analyst</strong></li>
+<li>Type your question or command in natural language</li>
+</ol>
+<h3 id="first-interaction">First Interaction </h3>
+<p>Try asking:</p>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>What is the current sprint?
+</code></pre><p>SARA will return the active sprint name, start/end dates, and timeframe.</p>
+<hr>
+<h2 id="2-sprint-overview--health-analysis">2. Sprint Overview &amp; Health Analysis </h2>
+<p>Get a complete picture of the current or any specific sprint.</p>
+<h3 id="example-prompts">Example Prompts </h3>
+<table>
+<thead>
+<tr>
+<th>What You Want</th>
+<th>What to Ask</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Full sprint report</td>
+<td><em>"Analyze the current sprint"</em></td>
+</tr>
+<tr>
+<td>Sprint health check</td>
+<td><em>"Give me a sprint health report"</em></td>
+</tr>
+<tr>
+<td>Quick status</td>
+<td><em>"What is the sprint status?"</em></td>
+</tr>
+<tr>
+<td>Specific sprint</td>
+<td><em>"Analyze Sprint 14"</em></td>
+</tr>
+<tr>
+<td>Planning check</td>
+<td><em>"Is our sprint realistically planned?"</em></td>
+</tr>
+<tr>
+<td>Sprint with capacity</td>
+<td><em>"Show sprint health with team capacity"</em></td>
+</tr>
+</tbody>
+</table>
+<h3 id="what-you-get">What You Get </h3>
+<p>A structured report with these sections:</p>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>📊 Team Development Capacity</td>
+<td>Per-member capacity table (from SharePoint)</td>
+</tr>
+<tr>
+<td>📋 Sprint Planning Overview</td>
+<td>Capacity vs remaining work, utilization %, buffer</td>
+</tr>
+<tr>
+<td>🔄 Spillover Stories</td>
+<td>Chronic (3+ sprints) and recent (2 sprints) carryovers</td>
+</tr>
+<tr>
+<td>📈 Sprint Burndown Snapshot</td>
+<td>Visual PNG chart + pace analysis</td>
+</tr>
+<tr>
+<td>🚨 Risks &amp; Observations</td>
+<td>Blocked items, overloaded developers, positive signals</td>
+</tr>
+</tbody>
+</table>
+<h3 id="sprint-health-verdict">Sprint Health Verdict </h3>
+<table>
+<thead>
+<tr>
+<th>Utilization</th>
+<th>Verdict</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&lt; 85%</td>
+<td>✅ Realistically planned</td>
+<td>Team has healthy buffer</td>
+</tr>
+<tr>
+<td>85–100%</td>
+<td>⚠️ At risk</td>
+<td>Tight capacity, any disruption causes spillover</td>
+</tr>
+<tr>
+<td>&gt; 100%</td>
+<td>🔴 Overcommitted</td>
+<td>More work than available capacity</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="3-developer-performance">3. Developer Performance </h2>
+<p>Analyze how work is distributed across the team.</p>
+<h3 id="example-prompts-1">Example Prompts </h3>
+<table>
+<thead>
+<tr>
+<th>What You Want</th>
+<th>What to Ask</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Team performance</td>
+<td><em>"Show developer performance this sprint"</em></td>
+</tr>
+<tr>
+<td>Workload distribution</td>
+<td><em>"How is work distributed across the team?"</em></td>
+</tr>
+<tr>
+<td>Individual stats</td>
+<td><em>"How many story points has each developer delivered?"</em></td>
+</tr>
+<tr>
+<td>Completion rates</td>
+<td><em>"Show story completion rates per developer"</em></td>
+</tr>
+</tbody>
+</table>
+<h3 id="what-you-get-1">What You Get </h3>
+<p>A per-developer breakdown showing:</p>
+<ul>
+<li>Stories assigned / completed / in-progress / not started</li>
+<li>Story points delivered vs total assigned</li>
+<li>Workload distribution across the team</li>
+</ul>
+<blockquote>
+<p>SARA never singles out underperformers. The focus is on team health, balanced workload, and systemic patterns.</p>
+</blockquote>
+<hr>
+<h2 id="4-burndown-charts">4. Burndown Charts </h2>
+<p>Generate visual sprint burndown charts with trend analysis.</p>
+<h3 id="example-prompts-2">Example Prompts </h3>
+<table>
+<thead>
+<tr>
+<th>What You Want</th>
+<th>What to Ask</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Current burndown</td>
+<td><em>"Generate a burndown chart"</em></td>
+</tr>
+<tr>
+<td>With data export</td>
+<td><em>"Create burndown chart with CSV data"</em></td>
+</tr>
+<tr>
+<td>Specific date</td>
+<td><em>"Show burndown as of 2026-08-25"</em></td>
+</tr>
+<tr>
+<td>Specific sprint</td>
+<td><em>"Burndown chart for Sprint 13"</em></td>
+</tr>
+</tbody>
+</table>
+<h3 id="what-you-get-2">What You Get </h3>
+<p><strong>Visual PNG Chart</strong> containing:</p>
+<ul>
+<li>🔵 Blue line = Ideal burndown (Mon–Fri working days only)</li>
+<li>🔴 Red line = Actual development burndown</li>
+<li>Dashed vertical line = Today marker</li>
+<li>Gray dashed horizontal line = Scope line</li>
+<li>Stats annotation box with key metrics</li>
+<li>Legend and rotated day labels</li>
+</ul>
+<p><strong>Summary Table:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Initial Scope</td>
+<td>45 SP</td>
+</tr>
+<tr>
+<td>Remaining Work</td>
+<td>18 SP</td>
+</tr>
+<tr>
+<td>Ideal Remaining (Day 7)</td>
+<td>15 SP</td>
+</tr>
+<tr>
+<td>Gap vs Ideal</td>
+<td>+3 SP (behind)</td>
+</tr>
+<tr>
+<td>Working Days Left</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Required Daily Burn</td>
+<td>6 SP/day</td>
+</tr>
+<tr>
+<td>Pace Status</td>
+<td>Behind ideal pace</td>
+</tr>
+</tbody>
+</table>
+<p><strong>CSV Export</strong> (optional): Day-by-day raw data for your own analysis.</p>
+<hr>
+<h2 id="5-team-capacity">5. Team Capacity </h2>
+<p>Understand available development capacity from SharePoint data.</p>
+<blockquote>
+<p><strong>Prerequisite:</strong> SharePoint integration must be configured. See <a href="SETUP-GUIDE.md">SETUP-GUIDE.md</a>.</p>
+</blockquote>
+<h3 id="example-prompts-3">Example Prompts </h3>
+<table>
+<thead>
+<tr>
+<th>What You Want</th>
+<th>What to Ask</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Current capacity</td>
+<td><em>"Show team capacity"</em></td>
+</tr>
+<tr>
+<td>Specific sprint</td>
+<td><em>"Get capacity for Sprint 15"</em></td>
+</tr>
+<tr>
+<td>Capacity vs work</td>
+<td><em>"Compare capacity to remaining work"</em></td>
+</tr>
+</tbody>
+</table>
+<h3 id="what-you-get-3">What You Get </h3>
+<p>A capacity table showing:</p>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Member</td>
+<td>Team member name</td>
+</tr>
+<tr>
+<td>Developer %</td>
+<td>% of time allocated to development</td>
+</tr>
+<tr>
+<td>Brutto</td>
+<td>Total available days</td>
+</tr>
+<tr>
+<td>Absent</td>
+<td>Days off / leave</td>
+</tr>
+<tr>
+<td>Netto</td>
+<td>Net available days</td>
+</tr>
+<tr>
+<td>Dev Capacity</td>
+<td>Actual development capacity (person-days)</td>
+</tr>
+<tr>
+<td>Comments</td>
+<td>Notes (e.g., "on leave Mon–Wed")</td>
+</tr>
+</tbody>
+</table>
+<p>Plus a summary: Total Development Capacity, PO/Arch Capacity, Operative Capacity.</p>
+<hr>
+<h2 id="6-carryover--spillover-detection">6. Carryover &amp; Spillover Detection </h2>
+<p>Identify stories that have been carried forward across sprints.</p>
+<h3 id="example-prompts-4">Example Prompts </h3>
+<table>
+<thead>
+<tr>
+<th>What You Want</th>
+<th>What to Ask</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>All carryovers</td>
+<td><em>"Which stories have been carried over?"</em></td>
+</tr>
+<tr>
+<td>Chronic spillovers</td>
+<td><em>"Show stories in more than 3 sprints"</em></td>
+</tr>
+<tr>
+<td>Sprint history</td>
+<td><em>"Show sprint history for carryover detection"</em></td>
+</tr>
+</tbody>
+</table>
+<h3 id="what-you-get-4">What You Get </h3>
+<p>Two categories:</p>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Criteria</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>🚨 Critical Chronic Spillovers</td>
+<td>In 3+ sprints</td>
+<td>Needs escalation or splitting</td>
+</tr>
+<tr>
+<td>⚠️ Recent Spillovers</td>
+<td>In 2 sprints</td>
+<td>Monitor closely</td>
+</tr>
+</tbody>
+</table>
+<p>Each item shows: Work item ID, title, sprint history, assigned developer.</p>
+<hr>
+<h2 id="7-delivery-analysis-epics--features">7. Delivery Analysis (Epics &amp; Features) </h2>
+<p>Analyze delivery progress for a specific Epic or Feature.</p>
+<h3 id="example-prompts-5">Example Prompts </h3>
+<table>
+<thead>
+<tr>
+<th>What You Want</th>
+<th>What to Ask</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Epic delivery report</td>
+<td><em>"Analyze delivery of Epic #12345"</em></td>
+</tr>
+<tr>
+<td>Feature progress</td>
+<td><em>"How is Feature #67890 progressing?"</em></td>
+</tr>
+<tr>
+<td>Delivery KPIs</td>
+<td><em>"Show delivery KPIs for Epic #12345"</em></td>
+</tr>
+</tbody>
+</table>
+<h3 id="what-you-get-5">What You Get </h3>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>🎯 Epic/Feature Overview</td>
+<td>ID, title, owner, dates, state, priority</td>
+</tr>
+<tr>
+<td>🚦 Delivery Health Snapshot</td>
+<td>Overall status, schedule variance, scope stability, quality signal</td>
+</tr>
+<tr>
+<td>📦 Feature Breakdown</td>
+<td>Table of all child features with state, effort, risk</td>
+</tr>
+<tr>
+<td>📈 Delivery KPIs</td>
+<td>Completion %, removed features, effort logged, high-risk count</td>
+</tr>
+<tr>
+<td>🔎 Key Observations</td>
+<td>What went well, watch areas, risks</td>
+</tr>
+<tr>
+<td>💡 Recommendations</td>
+<td>Actionable coaching suggestions</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Health signals use traffic-light emojis:</strong></p>
+<ul>
+<li>🟢 On track / healthy</li>
+<li>🟡 Watch area / slight concern</li>
+<li>🔴 Risk / needs attention</li>
+</ul>
+<hr>
+<h2 id="8-retrospective-analysis">8. Retrospective Analysis </h2>
+<p>Fetch and analyze team retrospective boards.</p>
+<h3 id="example-prompts-6">Example Prompts </h3>
+<table>
+<thead>
+<tr>
+<th>What You Want</th>
+<th>What to Ask</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>List retro boards</td>
+<td><em>"Show retrospective boards"</em></td>
+</tr>
+<tr>
+<td>Full retro analysis</td>
+<td><em>"Analyze the latest retrospective"</em></td>
+</tr>
+<tr>
+<td>Team sentiment</td>
+<td><em>"What came out of the last retro?"</em></td>
+</tr>
+</tbody>
+</table>
+<h3 id="what-you-get-6">What You Get </h3>
+<ul>
+<li><strong>Board listing:</strong> All retro boards for the team</li>
+<li><strong>Full analysis:</strong> Categorized "What Went Well" and "What Didn't Go Well" feedback with:
+<ul>
+<li>Thematic sub-headings (Team Collaboration, Feature Delivery, Build &amp; Infrastructure, etc.)</li>
+<li>Upvote counts and contributor analysis</li>
+<li>Action items and ownership</li>
+<li>SARA coaching insights and recommendations</li>
+</ul>
+</li>
+</ul>
+<p><strong>Feedback categories (What Went Well):</strong></p>
+<ul>
+<li>🤝 Team Collaboration &amp; Support</li>
+<li>🚀 Feature Delivery &amp; Engineering Excellence</li>
+<li>🎤 Stakeholder Demo / Communication</li>
+</ul>
+<p><strong>Feedback categories (What Didn't Go Well):</strong></p>
+<ul>
+<li>🏗️ Build &amp; Infrastructure</li>
+<li>🧪 Environment &amp; Testing</li>
+<li>👥 Team Process</li>
+<li>📋 Planning &amp; Scope</li>
+</ul>
+<hr>
+<h2 id="9-bug-trend-analysis">9. Bug Trend Analysis </h2>
+<p>Track bug trends across sprints from Azure DevOps saved queries.</p>
+<h3 id="example-prompts-7">Example Prompts </h3>
+<table>
+<thead>
+<tr>
+<th>What You Want</th>
+<th>What to Ask</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bug trends</td>
+<td><em>"Show bug trend chart"</em></td>
+</tr>
+<tr>
+<td>Specific query</td>
+<td><em>"Get bug trends from query ID abc-123"</em></td>
+</tr>
+</tbody>
+</table>
+<h3 id="what-you-get-7">What You Get </h3>
+<p>A bug trend chart showing total, active, and resolved bug counts per sprint/iteration. If no query ID is provided, SARA will ask for it.</p>
+<blockquote>
+<p><strong>Prerequisite:</strong> You need a saved query in Azure DevOps that returns bug work items with iteration paths.</p>
+</blockquote>
+<hr>
+<h2 id="10-pipeline-health">10. Pipeline Health </h2>
+<p>Monitor CI/CD pipeline reliability and performance.</p>
+<h3 id="example-prompts-8">Example Prompts </h3>
+<table>
+<thead>
+<tr>
+<th>What You Want</th>
+<th>What to Ask</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>List pipelines</td>
+<td><em>"Show all pipelines"</em></td>
+</tr>
+<tr>
+<td>Pipeline health</td>
+<td><em>"What's the health of pipeline MyBuild?"</em></td>
+</tr>
+<tr>
+<td>Recent runs</td>
+<td><em>"Show last 10 runs of pipeline 42"</em></td>
+</tr>
+<tr>
+<td>Health score</td>
+<td><em>"Rate the health of our build pipeline"</em></td>
+</tr>
+</tbody>
+</table>
+<h3 id="what-you-get-8">What You Get </h3>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>✅ Latest Run Summary</td>
+<td>Run name, result, duration, build link</td>
+</tr>
+<tr>
+<td>📊 Recent Run Trend</td>
+<td>Last 10 runs with results and dates</td>
+</tr>
+<tr>
+<td>📈 KPIs &amp; Insights</td>
+<td>Pass/fail/cancellation rates, recovery trend</td>
+</tr>
+<tr>
+<td>⚠️ Risks &amp; Observations</td>
+<td>Stability patterns, duration variance</td>
+</tr>
+<tr>
+<td>🎯 Recommendations</td>
+<td>Root cause investigation, monitoring suggestions</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Health Score (1–10):</strong></p>
+<table>
+<thead>
+<tr>
+<th>Score</th>
+<th>Criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>9–10</td>
+<td>&gt;90% success rate, positive streak</td>
+</tr>
+<tr>
+<td>7–8</td>
+<td>70–90% success rate</td>
+</tr>
+<tr>
+<td>4–6</td>
+<td>40–70% success rate</td>
+</tr>
+<tr>
+<td>2–3</td>
+<td>10–40% success rate</td>
+</tr>
+<tr>
+<td>1</td>
+<td>&lt;10% success or 5+ consecutive failures</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="11-work-item-management">11. Work Item Management </h2>
+<p>Create, update, query, and manage work items directly from chat.</p>
+<h3 id="viewing-work-items">Viewing Work Items </h3>
+<table>
+<thead>
+<tr>
+<th>What You Want</th>
+<th>What to Ask</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Work item details</td>
+<td><em>"Show details of work item #12345"</em></td>
+</tr>
+<tr>
+<td>Check if exists</td>
+<td><em>"Does work item #99999 exist?"</em></td>
+</tr>
+<tr>
+<td>Search by title</td>
+<td><em>"Find work items about payment processing"</em></td>
+</tr>
+<tr>
+<td>Child items</td>
+<td><em>"Show children of Feature #12345"</em></td>
+</tr>
+<tr>
+<td>Comments</td>
+<td><em>"Show comments on work item #12345"</em></td>
+</tr>
+<tr>
+<td>Attachments</td>
+<td><em>"List attachments on #12345"</em></td>
+</tr>
+<tr>
+<td>Read attachment</td>
+<td><em>"Read the CSV attachment on #12345"</em></td>
+</tr>
+</tbody>
+</table>
+<h3 id="creating-work-items">Creating Work Items </h3>
+<table>
+<thead>
+<tr>
+<th>What You Want</th>
+<th>What to Ask</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Create a story</td>
+<td><em>"Create a User Story: As a user, I want to reset my password"</em></td>
+</tr>
+<tr>
+<td>Create a bug</td>
+<td><em>"Create a Bug: Login page shows 500 error on Firefox"</em></td>
+</tr>
+<tr>
+<td>Create a task</td>
+<td><em>"Create a Task under Story #12345: Update API documentation"</em></td>
+</tr>
+</tbody>
+</table>
+<h3 id="updating-work-items">Updating Work Items </h3>
+<table>
+<thead>
+<tr>
+<th>What You Want</th>
+<th>What to Ask</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Change state</td>
+<td><em>"Move #12345 to Active"</em></td>
+</tr>
+<tr>
+<td>Update points</td>
+<td><em>"Set story points to 5 on #12345"</em></td>
+</tr>
+<tr>
+<td>Assign</td>
+<td><em>"Assign #12345 to John Smith"</em></td>
+</tr>
+<tr>
+<td>Add comment</td>
+<td><em>"Add a comment to #12345: Discussed in refinement, ready for dev"</em></td>
+</tr>
+<tr>
+<td>Add tags</td>
+<td><em>"Add tag 'urgent' to #12345"</em></td>
+</tr>
+</tbody>
+</table>
+<h3 id="linking-work-items">Linking Work Items </h3>
+<table>
+<thead>
+<tr>
+<th>What You Want</th>
+<th>What to Ask</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Parent-child</td>
+<td><em>"Link #67890 as a child of #12345"</em></td>
+</tr>
+<tr>
+<td>Related items</td>
+<td><em>"Link #11111 and #22222 as related"</em></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="12-work-item-decomposition">12. Work Item Decomposition </h2>
+<p>Break down Epics and Features into well-structured User Stories.</p>
+<h3 id="example-prompts-9">Example Prompts </h3>
+<table>
+<thead>
+<tr>
+<th>What You Want</th>
+<th>What to Ask</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Decompose an epic</td>
+<td><em>"Decompose Epic #12345 into features"</em></td>
+</tr>
+<tr>
+<td>Break down feature</td>
+<td><em>"Break Feature #67890 into user stories"</em></td>
+</tr>
+<tr>
+<td>With strategy</td>
+<td><em>"Decompose #12345 using workflow slicing"</em></td>
+</tr>
+</tbody>
+</table>
+<h3 id="how-it-works">How It Works </h3>
+<ol>
+<li>SARA fetches the parent work item's full details (description, acceptance criteria, existing children)</li>
+<li>Analyzes the requirements using slicing strategies</li>
+<li>Generates a full decomposition proposal with:
+<ul>
+<li>User Stories in "As a... I want... So that..." format</li>
+<li>Acceptance criteria in Given/When/Then format</li>
+<li>Story point estimates (1, 2, 3, 5, or 8 SP)</li>
+<li>INVEST compliance check</li>
+<li>Dependency analysis</li>
+</ul>
+</li>
+<li><strong>Presents the proposal and waits for your confirmation</strong></li>
+<li>Only after you confirm, creates all items in Azure DevOps</li>
+</ol>
+<h3 id="slicing-strategies">Slicing Strategies </h3>
+<table>
+<thead>
+<tr>
+<th>Strategy</th>
+<th>How It Slices</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Workflow Slice</td>
+<td>By user workflow steps (Create → Update → Approve → Close)</td>
+</tr>
+<tr>
+<td>User Role Slice</td>
+<td>By persona (Admin, End User, Reviewer)</td>
+</tr>
+<tr>
+<td>Business Rule Slice</td>
+<td>By individual business rules</td>
+</tr>
+<tr>
+<td>Data Slice</td>
+<td>By data domains (Customer, Product, Invoice)</td>
+</tr>
+<tr>
+<td>Happy Path First</td>
+<td>Simplest working solution first, then edge cases</td>
+</tr>
+<tr>
+<td>Interface Slice</td>
+<td>By channel (Web, Mobile, API)</td>
+</tr>
+<tr>
+<td>Integration Slice</td>
+<td>By external system (SAP, Email, API)</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="13-email-drafting">13. Email Drafting </h2>
+<p>Create professional HTML emails from sprint reports — saved to your Outlook <strong>Drafts folder</strong> (never sent automatically).</p>
+<h3 id="example-prompts-10">Example Prompts </h3>
+<table>
+<thead>
+<tr>
+<th>What You Want</th>
+<th>What to Ask</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sprint review email</td>
+<td><em>"Draft a sprint review email"</em></td>
+</tr>
+<tr>
+<td>With recipients</td>
+<td><em>"Draft email to <a href="mailto:team@company.com">team@company.com</a> with the sprint summary"</em></td>
+</tr>
+<tr>
+<td>With burndown</td>
+<td><em>"Draft sprint email with the burndown chart embedded"</em></td>
+</tr>
+<tr>
+<td>Full workflow</td>
+<td><em>"Analyze the sprint and then draft an email with the results"</em></td>
+</tr>
+</tbody>
+</table>
+<h3 id="what-you-get-9">What You Get </h3>
+<p>A styled HTML email in Outlook Drafts containing:</p>
+<ul>
+<li>Professional header banner with sprint name and date</li>
+<li>All sprint analysis sections formatted for Outlook</li>
+<li>Styled tables, traffic-light indicators, and KPIs</li>
+<li>Embedded burndown chart (PNG) if generated earlier</li>
+<li>Professional footer</li>
+</ul>
+<h3 id="workflow">Workflow </h3>
+<ol>
+<li>First, run a sprint analysis (SARA calls the analysis tools)</li>
+<li>Then ask to draft the email</li>
+<li>SARA formats the report as Outlook-compatible HTML</li>
+<li>The email appears in your <strong>Outlook Drafts</strong> folder</li>
+<li>Open Outlook → Drafts → review and send manually</li>
+</ol>
+<blockquote>
+<p><strong>Note:</strong> Requires Outlook Desktop on Windows.</p>
+</blockquote>
+<hr>
+<h2 id="14-sharepoint-integration">14. SharePoint Integration </h2>
+<p>Browse, search, and read documents from SharePoint Online.</p>
+<blockquote>
+<p><strong>Prerequisite:</strong> SharePoint must be configured. See <a href="SETUP-GUIDE.md">SETUP-GUIDE.md</a>.</p>
+</blockquote>
+<h3 id="authentication">Authentication </h3>
+<table>
+<thead>
+<tr>
+<th>What You Want</th>
+<th>What to Ask</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sign in</td>
+<td><em>"Log in to SharePoint"</em></td>
+</tr>
+<tr>
+<td>Check status</td>
+<td><em>"Am I signed into SharePoint?"</em></td>
+</tr>
+<tr>
+<td>Sign out</td>
+<td><em>"Log out of SharePoint"</em></td>
+</tr>
+</tbody>
+</table>
+<p>First login uses <strong>device code flow</strong>: SARA shows a code → you open <code>https://microsoft.com/devicelogin</code> → enter the code → sign in. Subsequent calls are automatic.</p>
+<h3 id="browsing--searching">Browsing &amp; Searching </h3>
+<table>
+<thead>
+<tr>
+<th>What You Want</th>
+<th>What to Ask</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>List sites</td>
+<td><em>"Show my SharePoint sites"</em></td>
+</tr>
+<tr>
+<td>Browse documents</td>
+<td><em>"List documents in Shared Documents"</em></td>
+</tr>
+<tr>
+<td>Browse subfolder</td>
+<td><em>"List files in the Team Capacity folder"</em></td>
+</tr>
+<tr>
+<td>Search</td>
+<td><em>"Search SharePoint for sprint planning template"</em></td>
+</tr>
+<tr>
+<td>Read a document</td>
+<td><em>"Read the content of Sprint 15 Capacity.xlsx"</em></td>
+</tr>
+<tr>
+<td>Recent changes</td>
+<td><em>"What documents changed recently?"</em></td>
+</tr>
+<tr>
+<td>List items</td>
+<td><em>"Show items from the Action Items list"</em></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="15-prompt-templates">15. Prompt Templates </h2>
+<p>SARA includes 7 pre-built prompt templates for common workflows. These provide one-click access to frequent tasks.</p>
+<table>
+<thead>
+<tr>
+<th>Prompt</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SARA Sprint Overview &amp; Health Analysis</td>
+<td>Full sprint health report</td>
+</tr>
+<tr>
+<td>SARA Developer Performance Analysis</td>
+<td>Per-developer metrics</td>
+</tr>
+<tr>
+<td>SARA Burndown Chart Generation</td>
+<td>Burndown chart with analysis</td>
+</tr>
+<tr>
+<td>SARA Team Capacity Planning &amp; Monitoring</td>
+<td>Capacity and utilization</td>
+</tr>
+<tr>
+<td>SARA Pipeline Health Analysis</td>
+<td>CI/CD pipeline monitoring</td>
+</tr>
+<tr>
+<td>SARA Email Drafting</td>
+<td>Draft sprint email in Outlook</td>
+</tr>
+<tr>
+<td>SARA SharePoint Document Context Support</td>
+<td>SharePoint document access</td>
+</tr>
+</tbody>
+</table>
+<h3 id="how-to-use-prompt-templates">How to Use Prompt Templates </h3>
+<ol>
+<li>Open Copilot Chat</li>
+<li>Type <code>/</code> to see available prompts</li>
+<li>Select a SARA prompt</li>
+<li>The prompt pre-fills with the right instructions — just press Enter</li>
+</ol>
+<hr>
+<h2 id="16-tips--best-practices">16. Tips &amp; Best Practices </h2>
+<h3 id="getting-better-results">Getting Better Results </h3>
+<table>
+<thead>
+<tr>
+<th>Tip</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Be specific about the sprint</td>
+<td><em>"Analyze Sprint 14"</em> instead of <em>"Analyze the sprint"</em></td>
+</tr>
+<tr>
+<td>Chain requests</td>
+<td><em>"Analyze the sprint and then draft an email with the results"</em></td>
+</tr>
+<tr>
+<td>Ask for specific sections</td>
+<td><em>"Just show me the spillover stories"</em></td>
+</tr>
+<tr>
+<td>Provide work item IDs</td>
+<td><em>"Show details of #12345"</em> is faster than searching by title</td>
+</tr>
+<tr>
+<td>Use follow-up questions</td>
+<td>After analysis, ask <em>"Drill into Feature #67890"</em></td>
+</tr>
+</tbody>
+</table>
+<h3 id="common-multi-step-workflows">Common Multi-Step Workflows </h3>
+<p><strong>1. Sprint Review Meeting Prep:</strong></p>
+<ul>
+<li><em>"Analyze the current sprint with capacity and burndown"</em></li>
+<li><em>"Draft a sprint review email with the analysis"</em></li>
+</ul>
+<p><strong>2. Risk Assessment:</strong></p>
+<ul>
+<li><em>"Show carryover stories"</em></li>
+<li><em>"Which developers are overloaded?"</em></li>
+<li><em>"Are there any blocked items?"</em></li>
+</ul>
+<p><strong>3. Feature Delivery Tracking:</strong></p>
+<ul>
+<li><em>"Analyze delivery of Epic #12345"</em></li>
+<li><em>"Drill into the high-risk features"</em></li>
+<li><em>"Draft a leadership summary email"</em></li>
+</ul>
+<p><strong>4. Sprint Planning Validation:</strong></p>
+<ul>
+<li><em>"Show team capacity for next sprint"</em></li>
+<li><em>"Is our sprint planning realistic?"</em></li>
+</ul>
+<p><strong>5. Retrospective Review:</strong></p>
+<ul>
+<li><em>"Analyze the latest retrospective"</em></li>
+<li><em>"What are the recurring themes?"</em></li>
+<li><em>"Draft a retro summary email"</em></li>
+</ul>
+<h3 id="what-sara-does-not-do">What SARA Does NOT Do </h3>
+<ul>
+<li>SARA <strong>never sends emails</strong> — drafts are saved to Outlook Drafts only</li>
+<li>SARA <strong>never deletes</strong> work items</li>
+<li>SARA <strong>never criticizes individuals</strong> — focus is on systemic patterns and team health</li>
+<li>SARA <strong>always asks for confirmation</strong> before creating work items from decomposition</li>
+<li>SARA does not have access to source code repositories or pull requests</li>
+</ul>
+
+      </div>
+      
+      
+    
+    
+    
+    
+    
+    
+  
+    </body></html>

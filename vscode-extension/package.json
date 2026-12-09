@@ -2,7 +2,7 @@
   "name": "sara-scrum-review-agent",
   "displayName": "SARA - Scrum Review Agent",
   "description": "Scrum Assistant in Reporting and Automation - Azure DevOps sprint analysis via MCP, packaged as a one-click install VS Code extension.",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "publisher": "your-org-internal",
   "private": true,
   "engines": {
@@ -65,9 +65,10 @@
     }
   },
   "scripts": {
-    "vscode:prepublish": "npm run copy-server && npm run compile",
+    "vscode:prepublish": "npm run bundle-server && npm run copy-server && npm run compile",
     "compile": "tsc -p ./",
     "watch": "tsc -watch -p ./",
+    "bundle-server": "cd ../mcp-server && npm run bundle",
     "copy-server": "node ./scripts/copy-server.js",
     "package": "npm run vscode:prepublish && vsce package"
   },
